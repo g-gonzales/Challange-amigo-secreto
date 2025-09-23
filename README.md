@@ -1,4 +1,5 @@
 Sorteador de Nomes
+
 Este é um projeto simples e intuitivo para sortear nomes. Ele permite que você adicione uma lista de amigos e, com apenas um clique, selecione aleatoriamente um deles para uma brincadeira, um amigo secreto, ou qualquer outra ocasião.
 
 Funcionalidades
